@@ -1,0 +1,9 @@
+.idea/
+cmake-build-*/
+
+# Generated binaries and debug symbols
+*.exe
+*.out
+*.obj
+*.o
+*.pdb
